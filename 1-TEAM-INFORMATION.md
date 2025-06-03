@@ -6,7 +6,7 @@ Megha K | 854| 01FE24BCV073 | 01fe24bcv073@kletech.ac.in
 Katepogu Susan | 859 | 01FE24BCV075| 01fe24bcv075@kletech.ac.in
 Hannah K | 866 | 01FE24BCV077 | 01fe24bcv077@kletech.ac.in
 Abhishek | 852 | 01FE24BCV072 | 01fe24bcv072@kletech.ac.in
-Rohan | 867| 01FE24BME077 | 01fe24bme077@kletech.ac.in
+Rohan | 867| 01FE24BCV081 | 01fe24bcv081@kletech.ac.in
 
 
 
@@ -15,4 +15,4 @@ Megha K	854	01FE24BCV073	[01fe24bcv073@kletech.ac.in](mailto:01fe24bcv073@kletec
 Katepogu Susan	859	01FE24BCV075	[01fe24bcv075@kletech.ac.in](mailto:01fe24bcv075@kletech.ac.in)
 Hannah K 	866	01FE24BCV077	[01fe24bcv077@kletech.ac.in](mailto:01fe24bcv077@kletech.ac.in)
 Abhishek 	852	01FE24BCV072	[01fe24bcv072@kletech.ac.in](mailto:01fe24bcv072@kletech.ac.in)
-Rohan	867	01FE24BCV077	[01fe24bme077@kletech.ac.in](mailto:01fe24bme077@kletech.ac.in)
+Rohan	867	01FE24BCV081	[01fe24bcv081@kletech.ac.in](mailto:01fe24bcv081@kletech.ac.in)
