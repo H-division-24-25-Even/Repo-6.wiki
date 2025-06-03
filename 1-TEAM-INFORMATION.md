@@ -11,8 +11,8 @@ Rohan | 867| 01FE24BME077 | 01fe24bme077@kletech.ac.in
 
 
 Name	Roll No.	USN NO.	E-Mail
-Sakshi M Korishetti	827	01FE24BME099	[01fe24bme099@kletech.ac.in](mailto:01fe24bme099@kletech.ac.in)
-Rakshita	811	01FE24BME082	[01fe24bme082@kletech.ac.in](mailto:01fe24bme082@kletech.ac.in)
-Sheetal M Ladwa	826	01FE24BME098	[01fe24bme098@kletech.ac.in](mailto:01fe24bme098@kletech.ac.in)
-Omkar S Patil	802	01FE24BME067	[01fe24bme067@kletech.ac.in](mailto:01fe24bme067@kletech.ac.in)
-Chatrapati S Talawar	807	01FE24BME077	[01fe24bme077@kletech.ac.in](mailto:01fe24bme077@kletech.ac.in)
+Megha K	854	01FE24BCV073	[01fe24bcv073@kletech.ac.in](mailto:01fe24bcv073@kletech.ac.in)
+Katepogu Susan	859	01FE24BCV075	[01fe24bcv075@kletech.ac.in](mailto:01fe24bcv075@kletech.ac.in)
+Hannah K 	866	01FE24BCV077	[01fe24bcv077@kletech.ac.in](mailto:01fe24bcv077@kletech.ac.in)
+Abhishek 	852	01FE24BCV072	[01fe24bcv072@kletech.ac.in](mailto:01fe24bcv072@kletech.ac.in)
+Rohan	867	01FE24BCV077	[01fe24bme077@kletech.ac.in](mailto:01fe24bme077@kletech.ac.in)
