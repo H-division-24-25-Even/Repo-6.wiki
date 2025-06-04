@@ -7,6 +7,7 @@ A concrete mixing machine, or concrete mixer, is designed to efficiently combine
  It Improves efficiency by reducing mixing time and Enhances quality by ensuring a consistent mix, Reduces labor by eliminating the need for manual mixing, Minimizes material waste with precise measurements.
 
 SL NO| NAMES|REFERENCE LINK|COMPONENTS|
+
 1 Megha 
 
 2 Susan 
