@@ -19,10 +19,7 @@ SL NO| NAMES|REFERENCE LINK|COMPONENTS|
 
 COMPONENTS OF CONCRETE MIXING MACHINE
 1 Motors: DC motors,Stepper motor
-2 Sensors:
-3
-4
-5 Power Supply:
-6 
+2
+
 
 
