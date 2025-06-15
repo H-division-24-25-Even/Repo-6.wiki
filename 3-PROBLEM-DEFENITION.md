@@ -25,22 +25,17 @@ What is the capacity of the machine? | 0.5 cubic meters per concrete batch |   
 what is the maximum mixing required for concrete batch? | 2 cubic meters per concrete batch. |   |   | yes
 
 
-Problem Definition 1.1
+PROBLEM DEFINITION 1.1
 
 Design a semi-automatic construction bot for preparing the concrete mixture ,that can mix ingredients quickly and uniformly, ensuring minimal time consumption. The machine should be portable and user-friendly 
 
 SL NO |  Objective
 -- | -- 
-1 | yes
-2 | yes
-3 | yes
-4 |  
+1 | Semi Automatic
+2 | Durable
+3 | User friendly
+4 | Capacity
 5 |  
-6 |   
-7 |
-8 |  
-9 |  
-10 |  
-11 | 
 
+PROBLEM DEFINITION 1.2
 
