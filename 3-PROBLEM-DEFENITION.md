@@ -38,4 +38,17 @@ SL NO |  Objective
 5 |  
 
 PROBLEM DEFINITION 1.2
+Design a semi-automatic construction bot for preparing the concrete mixture ,that can mix ingredients quickly and uniformly, ensuring minimal time consumption, the machine should be portable and user-friendly. The machine must be able to mix a minimum of 0.5 cubic meters of concrete per batch, and a maximum of 2 cubic meters per batch, the mixing time should not exceed 10 minutes for uniform distribution of ingredients, the machine should operate with an average power consumption not exceeding 5 kW to ensure energy efficiency, the machine should be designed for long-term use minimum of 5 years, the machine should weigh no more than 500 kg 
+
+SL NO | functions
+-- |--
+1 | Uniform Mixture
+2 | Reduces Material Waste
+3 | 
+4 |
+5 |
+
+PROBLEM DEFINITION 1.3
+
+
 
