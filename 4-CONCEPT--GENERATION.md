@@ -11,4 +11,5 @@ SL NO | Functions from User Perspective | Functions from designer perspective
 7 | Energy efficiency | designed to be energy efficient to minimize electricity use.
  
 
+4.2 FUNCTION TREE
 
