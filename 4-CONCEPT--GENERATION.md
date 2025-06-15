@@ -1,6 +1,6 @@
 4.1 ESTABLISHING FUNCTION
 
-SL NO | Functions from User Perspective | n
+SL NO | Functions from User Perspective | Functions from designer perspective
 -- | -- | --
 1 | Mixing | uniform mixing to ensure material mixed thoroughly to achieve uniform consistency.
 2 | indication of mixing machine | start button , stopping button, mixing time display.
