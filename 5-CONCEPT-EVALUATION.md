@@ -21,3 +21,7 @@ FUNCTION CLUSTERING
 ![Screenshot 2025-06-16 002203](https://github.com/user-attachments/assets/11028650-f106-4863-aec3-4b8a0992fc00)
 
 
+![Screenshot 2025-06-16 002238](https://github.com/user-attachments/assets/bac03ed6-f4ef-4f25-b714-24044002cd8f)
+
+![Screenshot 2025-06-16 002203](https://github.com/user-attachments/assets/96c7f2ef-3df4-4021-9e0c-5226a1eefcb4)
+
