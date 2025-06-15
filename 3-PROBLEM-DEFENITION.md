@@ -29,4 +29,18 @@ Problem Definition 1.1
 
 Design a semi-automatic construction bot for preparing the concrete mixture ,that can mix ingredients quickly and uniformly, ensuring minimal time consumption. The machine should be portable and user-friendly 
 
+SL NO |  Objective
+-- | -- 
+1 | yes
+2 | yes
+3 | yes
+4 |  
+5 |  
+6 |   
+7 |
+8 |  
+9 |  
+10 |  
+11 | 
+
 
