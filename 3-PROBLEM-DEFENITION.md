@@ -16,6 +16,11 @@ What' s the overall weight? | 450 to 500 kg |   |   | yes
 How does the machine ensure uniform mixing of materials? | rotating mechanism of the materials is used |   | yes |  
 Do you use any indication in prototype? | yes we use |   | yes |  
 What is the capacity of the machine? | It depends on the type of designs like small scale,medium scale,large scale. | yes |   |  
+
+
+
+
+
 What is the mixing time for uniform distribution of ingredient? | the mixing time should not exceed 10 min |   |   | yes
 What is the average power consumption? | 5KW to 500 kw is the average power consumption |   |   | yes
 Is that reduces the material waste? | it reduces material wastage and ensures the correct amount of ingredient used. |   | yes |  
