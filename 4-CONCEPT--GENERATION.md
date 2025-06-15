@@ -14,3 +14,8 @@ SL NO | Functions from User Perspective | Functions from designer perspective
 4.2 FUNCTION TREE
 
 ![Screenshot 2025-06-15 231543](https://github.com/user-attachments/assets/fbd55a18-c930-457a-9e59-511e31381bc2)
+
+
+
+4.3 MORPHOLOGICAL CHART
+
