@@ -5,9 +5,10 @@
 ![Screenshot 2025-06-15 234337](https://github.com/user-attachments/assets/73cd991f-2760-494f-826a-5f12f9dbff54)
 ![Screenshot 2025-06-15 234401](https://github.com/user-attachments/assets/7a319d97-5ac2-4f0f-87f9-8ccef9cee315)
 
-5.2 HGFV
+5.2 
 DESIGN 1
-![Screenshot 2025-06-15 235737](https://github.com/user-attachments/assets/62b14748-8ddf-4d33-ae37-1be0063c257c) DESIGN 2
+![Screenshot 2025-06-15 235737](https://github.com/user-attachments/assets/62b14748-8ddf-4d33-ae37-1be0063c257c) 
+DESIGN 2
 ![Screenshot 2025-06-15 235807](https://github.com/user-attachments/assets/0c84cda4-936d-460e-99bf-7949775688ff)
 DESIGN 3
 ![Screenshot 2025-06-16 000006](https://github.com/user-attachments/assets/3078cdc8-dfec-4141-a5d3-90bdea0b8b73)
