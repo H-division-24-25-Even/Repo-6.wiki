@@ -24,3 +24,8 @@ What is the capacity of the machine? | 0.5 cubic meters per concrete batch |   
 what is the maximum mixing required for concrete batch? | 2 cubic meters per concrete batch. |   |   | yes
 
 
+Problem Definition 1.1
+
+
+
+
