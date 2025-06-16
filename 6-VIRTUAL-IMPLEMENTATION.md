@@ -10,3 +10,13 @@ ARDUNIO WITH SERVO MOTOR
 
 
 FINAL CIRCUIT
+
+
+
+6.2 ALGORITHM 
+
+CONSTRUCTION BOT
+Step 1 : Start
+Step 2 : DC motor rotates at an angle 360.(concrete inside the drum get mixed)
+Step 3 : Servo motor rotates at an angle 135.
+Step 4 :Stop
