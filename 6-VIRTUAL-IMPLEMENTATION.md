@@ -1,15 +1,7 @@
 6.1 CIRCUIT DESIGN
-6.1.1 SUB SYSTEMS
-
-PARTS
-ARDUNIO WITH DC MOTOR
-
-
-
-ARDUNIO WITH SERVO MOTOR
-
 
 FINAL CIRCUIT
+![WhatsApp Image 2025-06-18 at 21 46 08_0aaa0941](https://github.com/user-attachments/assets/c6a75a1d-d4b2-4cba-8643-c8a5a1979762)
 
 
 
