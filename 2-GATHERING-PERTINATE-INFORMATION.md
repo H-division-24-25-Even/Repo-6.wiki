@@ -6,16 +6,6 @@ PURPOSE OF CONCRETE MIXING MACHINE
 A concrete mixing machine, or concrete mixer, is designed to efficiently combine cement, aggregates such as sand and gravel, and water to produce concrete. Its purpose is to ensure a uniform and consistent mix, which is essential for construction projects.
  It Improves efficiency by reducing mixing time and Enhances quality by ensuring a consistent mix, Reduces labor by eliminating the need for manual mixing, Minimizes material waste with precise measurements.
 
-SL NO| NAMES|REFERENCE LINK|COMPONENTS|
-
-1 Megha 
-
-2 Susan 
-
-3 Abhishek
-
-
-
 
 COMPONENTS OF CONCRETE MIXING MACHINE
 1 Motors: DC motors,Stepper motor
